@@ -1,0 +1,105 @@
+export interface Tool {
+  id: string;
+  name: string;
+  description: string;
+  category: 'pdf' | 'image-convert' | 'image-manage' | 'other';
+  icon: string;
+}
+
+export const tools: Tool[] = [
+  // PDF Tools
+  { id: 'merge-pdf', name: 'Merge PDF', description: 'Combine multiple PDF files into one document', category: 'pdf', icon: 'Combine' },
+  { id: 'split-pdf', name: 'Split PDF', description: 'Extract pages or split PDF into multiple files', category: 'pdf', icon: 'Split' },
+  { id: 'compress-pdf', name: 'Compress PDF', description: 'Reduce PDF file size while maintaining quality', category: 'pdf', icon: 'Archive' },
+  { id: 'pdf-to-word', name: 'PDF to Word', description: 'Convert PDF documents to editable Word files', category: 'pdf', icon: 'FileText' },
+  { id: 'pdf-to-ppt', name: 'PDF to PowerPoint', description: 'Transform PDF into PowerPoint presentations', category: 'pdf', icon: 'Presentation' },
+  { id: 'pdf-to-excel', name: 'PDF to Excel', description: 'Convert PDF tables to Excel spreadsheets', category: 'pdf', icon: 'Table' },
+  { id: 'word-to-pdf', name: 'Word to PDF', description: 'Convert Word documents to PDF format', category: 'pdf', icon: 'FileInput' },
+  { id: 'ppt-to-pdf', name: 'PowerPoint to PDF', description: 'Save PowerPoint as PDF files', category: 'pdf', icon: 'FileOutput' },
+  { id: 'excel-to-pdf', name: 'Excel to PDF', description: 'Convert Excel spreadsheets to PDF', category: 'pdf', icon: 'FileSpreadsheet' },
+  { id: 'edit-pdf', name: 'Edit PDF', description: 'Add text, images, and shapes to PDFs', category: 'pdf', icon: 'Edit' },
+  { id: 'pdf-to-jpg', name: 'PDF to JPG', description: 'Convert PDF pages to JPG images', category: 'pdf', icon: 'Image' },
+  { id: 'jpg-to-pdf', name: 'JPG to PDF', description: 'Convert JPG images to PDF documents', category: 'pdf', icon: 'FileImage' },
+  { id: 'sign-pdf', name: 'Sign PDF', description: 'Add electronic signature to your PDFs', category: 'pdf', icon: 'PenTool' },
+  { id: 'request-signatures', name: 'Request Signatures', description: 'Send PDFs for electronic signatures', category: 'pdf', icon: 'Send' },
+  { id: 'watermark-pdf', name: 'Watermark PDF', description: 'Add watermark text or image to PDFs', category: 'pdf', icon: 'Stamp' },
+  { id: 'rotate-pdf', name: 'Rotate PDF', description: 'Rotate PDF pages in any direction', category: 'pdf', icon: 'RotateCw' },
+  { id: 'html-to-pdf', name: 'HTML to PDF', description: 'Convert HTML web pages to PDF', category: 'pdf', icon: 'Code' },
+  { id: 'unlock-pdf', name: 'Unlock PDF', description: 'Remove password protection from PDFs', category: 'pdf', icon: 'Unlock' },
+  { id: 'protect-pdf', name: 'Protect PDF', description: 'Add password protection to secure PDFs', category: 'pdf', icon: 'Lock' },
+  { id: 'organize-pdf', name: 'Organize PDF', description: 'Reorder, delete, or rotate PDF pages', category: 'pdf', icon: 'FolderTree' },
+  { id: 'pdf-to-pdfa', name: 'PDF to PDF/A', description: 'Convert PDF to archival PDF/A format', category: 'pdf', icon: 'Archive' },
+  { id: 'repair-pdf', name: 'Repair PDF', description: 'Fix corrupted or damaged PDF files', category: 'pdf', icon: 'Wrench' },
+  { id: 'page-numbers', name: 'Page Numbers', description: 'Add page numbers to PDF documents', category: 'pdf', icon: 'Hash' },
+  { id: 'scan-to-pdf', name: 'Scan to PDF', description: 'Scan documents and save as PDF', category: 'pdf', icon: 'Scan' },
+  { id: 'pdf-ocr', name: 'PDF OCR', description: 'Extract text from scanned PDF documents', category: 'pdf', icon: 'ScanText' },
+  { id: 'compare-pdf', name: 'Compare PDF', description: 'Find differences between two PDFs', category: 'pdf', icon: 'GitCompare' },
+  { id: 'redact-pdf', name: 'Redact PDF', description: 'Remove sensitive information from PDFs', category: 'pdf', icon: 'EyeOff' },
+  { id: 'crop-pdf', name: 'Crop PDF', description: 'Trim margins and crop PDF pages', category: 'pdf', icon: 'Crop' },
+  { id: 'doc-to-pdf', name: 'DOC to PDF', description: 'Convert DOC files to PDF format', category: 'pdf', icon: 'FileType' },
+  { id: 'combine-pdf', name: 'Combine PDF', description: 'Merge multiple PDFs into one file', category: 'pdf', icon: 'Layers' },
+  { id: 'pdf-compressor', name: 'PDF Compressor', description: 'Compress large PDF files efficiently', category: 'pdf', icon: 'Minimize2' },
+  { id: 'delete-pdf-pages', name: 'Delete PDF Pages', description: 'Remove unwanted pages from PDF', category: 'pdf', icon: 'Trash2' },
+  { id: 'extract-pdf-pages', name: 'Extract PDF Pages', description: 'Extract specific pages from PDF', category: 'pdf', icon: 'FileOutput' },
+  { id: 'pdf-reader', name: 'PDF Reader', description: 'View and read PDF documents online', category: 'pdf', icon: 'Book' },
+  { id: 'number-pages', name: 'Number Pages', description: 'Add custom page numbering to PDFs', category: 'pdf', icon: 'ListOrdered' },
+  { id: 'pdf-form-filler', name: 'PDF Form Filler', description: 'Fill out PDF forms digitally', category: 'pdf', icon: 'FormInput' },
+  { id: 'share-pdf', name: 'Share PDF', description: 'Share PDFs with secure links', category: 'pdf', icon: 'Share2' },
+  { id: 'flatten-pdf', name: 'Flatten PDF', description: 'Flatten form fields and annotations', category: 'pdf', icon: 'Layers' },
+  { id: 'pdf-scanner', name: 'PDF Scanner', description: 'Scan and digitize paper documents', category: 'pdf', icon: 'ScanLine' },
+
+  // Image Conversion Tools
+  { id: 'jpg-to-png', name: 'JPG to PNG', description: 'Convert JPG images to PNG format', category: 'image-convert', icon: 'Image' },
+  { id: 'png-to-jpg', name: 'PNG to JPG', description: 'Convert PNG images to JPG format', category: 'image-convert', icon: 'Image' },
+  { id: 'jpg-to-webp', name: 'JPG to WebP', description: 'Convert JPG to modern WebP format', category: 'image-convert', icon: 'Image' },
+  { id: 'png-to-webp', name: 'PNG to WebP', description: 'Convert PNG to optimized WebP', category: 'image-convert', icon: 'Image' },
+  { id: 'webp-to-jpg', name: 'WebP to JPG', description: 'Convert WebP images to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'webp-to-png', name: 'WebP to PNG', description: 'Convert WebP images to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'heic-to-jpg', name: 'HEIC to JPG', description: 'Convert HEIC images to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'heic-to-png', name: 'HEIC to PNG', description: 'Convert HEIC images to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'gif-to-jpg', name: 'GIF to JPG', description: 'Convert animated GIF to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'gif-to-png', name: 'GIF to PNG', description: 'Convert GIF images to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'bmp-to-jpg', name: 'BMP to JPG', description: 'Convert BMP images to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'bmp-to-png', name: 'BMP to PNG', description: 'Convert BMP images to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'tiff-to-jpg', name: 'TIFF to JPG', description: 'Convert TIFF images to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'tiff-to-png', name: 'TIFF to PNG', description: 'Convert TIFF images to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'svg-to-png', name: 'SVG to PNG', description: 'Convert vector SVG to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'svg-to-jpg', name: 'SVG to JPG', description: 'Convert vector SVG to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'ico-to-png', name: 'ICO to PNG', description: 'Convert icon files to PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'png-to-ico', name: 'PNG to ICO', description: 'Create icon files from PNG', category: 'image-convert', icon: 'Image' },
+  { id: 'raw-to-jpg', name: 'RAW to JPG', description: 'Convert camera RAW to JPG', category: 'image-convert', icon: 'Camera' },
+  { id: 'jpg-to-gif', name: 'JPG to GIF', description: 'Convert JPG images to GIF', category: 'image-convert', icon: 'Image' },
+  { id: 'png-to-gif', name: 'PNG to GIF', description: 'Convert PNG images to GIF', category: 'image-convert', icon: 'Image' },
+  { id: 'avif-to-jpg', name: 'AVIF to JPG', description: 'Convert AVIF images to JPG', category: 'image-convert', icon: 'Image' },
+  { id: 'jpg-to-avif', name: 'JPG to AVIF', description: 'Convert JPG to AVIF format', category: 'image-convert', icon: 'Image' },
+
+  // Image Management Tools
+  { id: 'compress-image', name: 'Compress Image', description: 'Reduce image file size without quality loss', category: 'image-manage', icon: 'Minimize2' },
+  { id: 'resize-image', name: 'Resize Image', description: 'Change image dimensions and scale', category: 'image-manage', icon: 'Maximize2' },
+  { id: 'crop-image', name: 'Crop Image', description: 'Cut and trim image to desired size', category: 'image-manage', icon: 'Crop' },
+  { id: 'rotate-image', name: 'Rotate Image', description: 'Rotate images by any angle', category: 'image-manage', icon: 'RotateCw' },
+  { id: 'flip-image', name: 'Flip Image', description: 'Flip images horizontally or vertically', category: 'image-manage', icon: 'FlipHorizontal' },
+  { id: 'merge-images', name: 'Merge Images', description: 'Combine multiple images into one', category: 'image-manage', icon: 'Combine' },
+  { id: 'split-image', name: 'Split Image', description: 'Divide image into multiple parts', category: 'image-manage', icon: 'Split' },
+  { id: 'add-watermark-image', name: 'Add Watermark', description: 'Add text or logo watermark to images', category: 'image-manage', icon: 'Stamp' },
+  { id: 'change-background', name: 'Change Background', description: 'Remove or replace image background', category: 'image-manage', icon: 'Layers' },
+  { id: 'image-filter', name: 'Image Filter', description: 'Apply filters and effects to images', category: 'image-manage', icon: 'Wand2' },
+  { id: 'sharpen-image', name: 'Sharpen Image', description: 'Enhance image clarity and sharpness', category: 'image-manage', icon: 'Focus' },
+  { id: 'blur-image', name: 'Blur Image', description: 'Add blur effect to images', category: 'image-manage', icon: 'Disc' },
+
+  // Other Tools
+  { id: 'unit-converter', name: 'Unit Converter', description: 'Convert between different units of measurement', category: 'other', icon: 'Calculator' },
+  { id: 'time-converter', name: 'Time Converter', description: 'Convert time between different time zones', category: 'other', icon: 'Clock' },
+  { id: 'currency-converter', name: 'Currency Converter', description: 'Convert currencies with live exchange rates', category: 'other', icon: 'DollarSign' },
+  { id: 'calculator', name: 'Calculator', description: 'Advanced scientific calculator', category: 'other', icon: 'Calculator' },
+  { id: 'color-picker', name: 'Color Picker', description: 'Pick and convert color codes', category: 'other', icon: 'Palette' },
+  { id: 'qr-generator', name: 'QR Code Generator', description: 'Create QR codes instantly', category: 'other', icon: 'QrCode' },
+];
+
+export const categories = [
+  { id: 'all', name: 'All Tools', count: tools.length },
+  { id: 'pdf', name: 'PDF Tools', count: tools.filter(t => t.category === 'pdf').length },
+  { id: 'image-convert', name: 'Image Conversion', count: tools.filter(t => t.category === 'image-convert').length },
+  { id: 'image-manage', name: 'Image Management', count: tools.filter(t => t.category === 'image-manage').length },
+  { id: 'other', name: 'Other Tools', count: tools.filter(t => t.category === 'other').length },
+];
